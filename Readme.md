@@ -1,4 +1,4 @@
-# California House Price Prediction
+# House Price Prediction
 
 An end-to-end Machine Learning application built using Python and Streamlit.
 
